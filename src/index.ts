@@ -111,4 +111,8 @@ const personalityPlugin: Plugin = async (input: PluginInput) => {
   }
 }
 
-export default personalityPlugin
+export default {
+  id: "opencode-personality",
+  setup: async () => {},
+  server: personalityPlugin,
+}
